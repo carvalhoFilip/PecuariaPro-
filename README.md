@@ -1,69 +1,85 @@
-# PecuáriaPro
+# Pecuária Pro
 
-> O controle financeiro da sua fazenda, sem planilha.
+Controle financeiro para quem vive do campo. Você lança o que vendeu e o que gastou —
+gado, lavoura, leite, o que sair da fazenda — e vê o lucro real do mês sem somar nada
+à mão.
 
-O **PecuáriaPro** é um SaaS de gestão financeira para pecuaristas. O produtor registra suas vendas de gado, e o sistema calcula arrobas, faturamento, custos e lucro real automaticamente — tudo em um painel simples e direto.
+### **[pecuariapro.online](https://pecuariapro.online)**
 
----
+<img width="1288" height="951" alt="image" src="https://github.com/user-attachments/assets/93ca1710-f536-429c-a865-7243af6b842f" />
 
-## O problema
-
-O pecuarista vende o lote, recebe o pagamento e não sabe ao certo quanto lucrou. Os custos do mês ficam espalhados — ração, vacina, funcionário, medicamento — e no final o controle é feito de cabeça ou em caderno. Sem número real, não tem gestão.
-
-## A solução
-
-O PecuáriaPro centraliza vendas e custos em um único lugar. O produtor registra os dados da venda e o sistema faz todos os cálculos. O painel mostra faturamento, custos e lucro do mês em tempo real.
-
-**O que o sistema entrega:**
-
-- Registro de vendas com cálculo automático de arrobas e valor total
-- Controle de custos por categoria (ração, vacina, medicamento, funcionários, outros)
-- Dashboard com faturamento, custos e lucro do mês
-- Histórico completo com filtros por período e categoria
-- Relatório mensal consolidado
-- Médias por animal e por lote
+> As telas deste README são exemplos com dados fictícios.
 
 ---
 
-## Cálculo de arroba
+## Talvez isso esteja te incomodando
 
-```
-arrobas = peso_líquido / 15
-valor_total = arrobas × preço_da_arroba
-lucro = faturamento_total - custos_totais
-```
+- Você vende a produção e não sabe quanto realmente sobrou
+- Ração, vacina, frete e diária ficam no papel ou na memória
+- No fim do mês, o lucro é um chute — não um número
 
 ---
 
-## Stack
+## Serve para tudo que sai da sua fazenda
 
-- **Frontend:** Next.js 14, TypeScript, Tailwind CSS
-- **Backend:** Next.js API Routes
-- **Banco de dados:** PostgreSQL (via Prisma)
-- **Autenticação:** NextAuth.js
-- **Pagamentos:** Stripe
-- **Deploy:** Vercel
+Não é só gado. Você escolhe o que vendeu, em que unidade, e o sistema fecha a conta —
+tudo junto no mesmo lucro do mês.
 
----
+| Produção | Como você lança |
+|---|---|
+| **Gado** | cabeças e peso entram, a arroba sai calculada |
+| **Grãos** | soja, milho, feijão, arroz — por saca ou tonelada |
+| **Leite** | por litro, com o preço do período |
+| **Ovos e aves** | dúzia, caixa ou unidade |
+| **Hortaliça e fruta** | caixa, quilo ou unidade |
+| **O que mais vender** | você nomeia o produto e escolhe a unidade |
 
-## Modelo de negócio
+<img width="1440" height="698" alt="image" src="https://github.com/user-attachments/assets/c3b94261-252a-4de9-8e7e-f60b0ae1c3fa" />
 
-| Plano | Valor | Inclui |
-|-------|-------|--------|
-| Único | R$ 39/mês | Vendas ilimitadas, controle de custos, dashboard completo, histórico total, relatórios mensais |
+O formulário tem uma aba por tipo. Na de gado entram as cabeças e os pesos; na outra,
+você escreve o que vendeu e escolhe a unidade. Leva trinta segundos.
 
-Teste gratuito de 7 dias. Sem cartão de crédito.
-
----
-
-## Status
-
-🟢 Em produção
+<img width="1415" height="840" alt="image" src="https://github.com/user-attachments/assets/b422d731-faba-4c7d-9817-80009f4b8175" />
 
 ---
 
-## Repositório
+## E os custos da safra e do rebanho
 
-Este repositório é público para fins de portfólio. O código-fonte completo é privado.
+Cada gasto entra na sua categoria e aparece descontado do lucro: ração, semente, adubo,
+defensivo, combustível, máquinas, frete, vacina, medicamento, diária e funcionários,
+arrendamento.
 
-Para conhecer o produto: **[pecuariapro.online](https://pecuariapro.online)**
+<img width="1316" height="912" alt="image" src="https://github.com/user-attachments/assets/757e85fe-b0f2-423c-badb-acd127be2a9d" />
+
+---
+
+## O número que importa, pronto
+
+Faturamento, custos e lucro do mês atualizados a cada lançamento. Gráfico de receita
+contra custos dos últimos seis meses, para enxergar se a fazenda está melhorando ou
+piorando. E o histórico completo, com filtro por período.
+
+Sem planilha. Sem calculadora. Sem procurar folha.
+
+---
+
+## Planos
+
+**30 dias grátis, sem cartão.** Depois você escolhe:
+
+| | |
+|---|---|
+| **Mensal** | R$ 39/mês — cancele quando quiser |
+| **Anual** | R$ 390/ano — equivale a R$ 32,50/mês, dois meses grátis |
+
+---
+
+## Comece agora
+
+Crie sua conta, registre a primeira venda e veja o lucro do mês aparecer na hora.
+
+### **[pecuariapro.online](https://pecuariapro.online)**
+
+---
+
+Pecuária Pro © 2026 · Controle financeiro para quem vive do campo.
